@@ -7,3 +7,5 @@
 __pycache__/
 *.pyc
 *.egg-info/
+.claude/worktrees/
+.claude/settings.local.json
